@@ -46,3 +46,26 @@ Matrix4x4 data2[8];
 ubo.update(data2,0,8); // update all elements
 ```
 
+### Shading support objects
+`Tempest::Uniforms` - set of uniform variables to be passed into shader pipeline.  
+`Tempest::RenderPipeline` - rendering pipeline. Represents shaders, input assembly and render-state baked together in one object.  
+`Tempest::ComputePipeline` - represents pipeline for a compute shader.  
+
+### Rendering
+`Tempest::CommandBuffer` - list of commands to be submitted to gpu.  
+`Tempest::FrameBuffer` - set of output images and zbuffer.  
+`Tempest::RenderPass` - hint for framebuffer management.  
+
+#### Use case:
+```c++
+auto tex = device.attachment(TextureFormat::RGBA8,128,128);
+auto fbo = device.frameBuffer(tex);
+auto rp  = device.pass(FboMode(FboMode::PreserveOut,Color(0.f,0.f,1.f))); // clear to blue color at start, preserve output
+
+auto cmd = device.commandBuffer();
+{
+  auto enc = cmd.startEncoding(device);  // start recording commands
+  enc.setFramebuffer(fbo,rp);
+  ...
+} // command buffer is ready to use
+```
