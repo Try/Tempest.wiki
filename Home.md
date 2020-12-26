@@ -1,7 +1,7 @@
 Welcome to the Tempest wiki!
 
 Tempest is an open-source, simple, cross-platform graphics engine written in modern C++14.  
-Main idea behind this engine is to provide a low-level GPU-programming concepts, like Ubo,Vbo,Ssbo, in convenient C++ packaging, with RAII, types and templates. 
+Main idea behind this engine is to provide a low-level GPU-programming concepts, like Ubo, Vbo, Ssbo, in convenient C++ packaging, with RAII, types and templates. 
 
 ### Features
 * Multiplatform (Windows, Linux, 32bit and 64bit)
