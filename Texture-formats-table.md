@@ -21,3 +21,5 @@ NOTE: Texture can be converted to supported format, if needed
 | DXT3        |         |          |       |         |        |
 | DXT5        |         |          |       |         |        |
 | R11G11B10UF | VD      | D        | D     | V       |        |
+
+https://developer.apple.com/metal/Metal-Feature-Set-Tables.pdf
