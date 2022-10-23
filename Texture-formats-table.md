@@ -7,10 +7,10 @@ NOTE: Texture can be converted to supported format, if needed
 | RGB8        |         |          |       |         |        |
 | RGBA8       | VD      | VD       | D     | VD      | V      |
 | R16         |         |          |       |         |        |
-| RG16        |         |          |       |         |        |
+| RG16        | D       | D        | D     | d       |        |
 | RGB16       |         |          |       |         |        |
 | RGBA16      |         |          |       |         |        |
-| R32F        |         |          |       |         |        |
+| R32F        | D       | D        | D     | D       |        |
 | RG32F       |         |          |       |         |        |
 | RGB32F      |         |          |       |         |        |
 | RGBA32F     |         |          |       |         |        |
@@ -21,5 +21,6 @@ NOTE: Texture can be converted to supported format, if needed
 | DXT3        |         |          |       |         |        |
 | DXT5        |         |          |       |         |        |
 | R11G11B10UF | VD      | D        | D     | V       |        |
+| RGBA16F     | VD      | D        | D     | V       |        |
 
 https://developer.apple.com/metal/Metal-Feature-Set-Tables.pdf
