@@ -15,6 +15,10 @@ NOTE: Texture can be converted to supported format, if needed
 | RG32F       | VDM     | VDM      | D     | DM      | V      |
 | RGB32F      |         |          |       |         |        |
 | RGBA32F     | VDM     | VD       | D     | DM      | V      |
+| R32U        | VM      |          |       | M       | V      |
+| RG32U       | M       |          |       | M       |        |
+| RGB32U      |         |          |       |         |        |
+| RGBA32U     | M       |          |       | M       |        |
 | Depth16     | VM      | DM       | DM    | M       |        |
 | Depth24x8   |         | D        | D     |         |        |
 | Depth24S8   |         | D        | D     |         |        |
