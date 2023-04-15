@@ -1,5 +1,5 @@
 (WIP)
-NOTE: Texture can be converted to supported format, if needed
+NOTE: Read-only Texture can be converted to supported format, if needed.
 
 |             | Texture | RT/Depth | MSAA4 | Storage | Atomic |
 |-------------|---------|----------|-------|---------|--------|
