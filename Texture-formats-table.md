@@ -11,14 +11,14 @@ NOTE: Read-only Texture can be converted to supported format, if needed.
 | RG16        | DM      | DM       | DM    | DM      |        |
 | RGB16       |         |          |       |         |        |
 | RGBA16      | DM      | DM       | DM    | DM      |        |
-| R32F        | VDM     | VDM      | DM    | DM      | V      |
+| R32F        | VDM     | VDM      | DM    | DM      | VD     |
 | RG32F       | VDM     | VDM      | D     | DM      | V      |
 | RGB32F      |         |          |       |         |        |
 | RGBA32F     | VDM     | VD       | D     | DM      | V      |
-| R32U        | VM      |          |       | M       | V      |
-| RG32U       | M       |          |       | M       |        |
+| R32U        | VM      | D        | D     | DM      | VD     |
+| RG32U       | M       | D        | D     | DM      |        |
 | RGB32U      |         |          |       |         |        |
-| RGBA32U     | M       |          |       | M       |        |
+| RGBA32U     | M       | D        | D     | DM      |        |
 | Depth16     | VM      | DM       | DM    | M       |        |
 | Depth24x8   |         | D        | D     |         |        |
 | Depth24S8   |         | D        | D     |         |        |
