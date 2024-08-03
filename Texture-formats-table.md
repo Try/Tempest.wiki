@@ -15,7 +15,7 @@ NOTE: Read-only Texture can be converted to supported format, if needed.
 | RG32F       | VDM     | VDM      | D     | DM      | V      |
 | RGB32F      |         |          |       |         |        |
 | RGBA32F     | VDM     | VD       | D     | DM      | V      |
-| R32U        | VM      | D        | D     | DM      | VD     |
+| R32U        | VM      | D        | D     | VDM     | VDM    |
 | RG32U       | M       | D        | D     | DM      |        |
 | RGB32U      |         |          |       |         |        |
 | RGBA32U     | M       | D        | D     | DM      |        |
